@@ -5,6 +5,7 @@
 *.lnk
 *.LOG
 *.ini
+*.xlsx
 *CN3775*.mdb
 WE - Custom Magnetics.DbLib
 00 - New Parts.DbLib
